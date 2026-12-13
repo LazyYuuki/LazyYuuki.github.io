@@ -14,6 +14,7 @@ It is just a place where I dump all the books I have read and want to read (non-
 
 # 2026
 
+- [x] [How Big Things Get Done](/quotes/how-big-things-get-done) - Bent Flyvbjerg, Dan Gardner
 - [x] [Utopia for Realist and How We Can Get There](/quotes/utopia-for-realist) - Rutger Bregman
 
 # 2025
