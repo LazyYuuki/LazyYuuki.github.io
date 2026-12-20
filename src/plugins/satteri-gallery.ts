@@ -13,8 +13,8 @@ import { fileURLToPath } from 'node:url';
 import type { Element, ElementContent, Text as HastText } from 'hast';
 
 // ── MDAST plugin: normalize vault-absolute image paths ───────────────────────
-// Content is flat per collection (src/content/posts/*.md alongside a shared
-// posts/attachments/ folder) rather than one directory per entry, so the only
+// Some content uses shared attachments (e.g. src/content/essays/attachments/)
+// instead of one directory per entry, so the only
 // vault-absolute form that occurs here is `<collection>/attachments/x.jpg`.
 function resolveVaultImageUrl(url: string, fileURL: URL | undefined): string {
   if (/^https?:\/\//.test(url)) return url;

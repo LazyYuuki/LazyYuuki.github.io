@@ -1,12 +1,12 @@
 ---
-title: My Build List
+title: "Projects: To Build"
 lang: en
-translationKey: lists/build-list
+translationKey: projects/to-build
 ---
 
-This is where I brain-dump all of my "greatest idea ever that may or may not see the light of day that I want to build."
+Ideas I'd like to build, whether or not they ever see the light of day.
 
-# No time limit
+## No time limit
 
 1. ~~[ ] Another Tensor Library~~
 2. ~~[ ] Make a note editor as a PWA that can run on Ipad~~
@@ -20,10 +20,8 @@ This is where I brain-dump all of my "greatest idea ever that may or may not see
 10. [ ] An app that summarize and recommend suitable podcast
 11. [ ] Make an emoji input for gitui
 
-# 2025
+## 2025
 
 1. [ ] Make a GPT implementation from scratch purely in Zig.
 2. [ ] Make my own email client that I want to use.
 3. [ ] Make my own interpreter.
-
-

@@ -1,10 +1,10 @@
 ---
-title: My Problem List
+title: "Projects: To Fix"
 lang: en
-translationKey: lists/problems-list
+translationKey: projects/to-fix
 ---
 
-This is just where It talk about all the problems in life I randomly think of.
+These are problems I've come across that I'd like to solve.
 
 1. Inspection of food manufacturing is still done by human which is very tiring and hazardous for some ingredients such as onion and so on. Also very prone to error and take up man powers.
 2. No easy way to get favicon or logo to company or projects or anything

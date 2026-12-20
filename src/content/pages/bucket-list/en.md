@@ -1,7 +1,7 @@
 ---
 title: My Bucket List
 lang: en
-translationKey: lists/bucket-list
+translationKey: bucket-list
 ---
 
 Here are a mix of some aspiration I have in life, some random shower thought, and some spontaneous things I would like to do with my life before I kick the bucket.

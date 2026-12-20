@@ -1,5 +1,6 @@
 ---
-title: Words to live by 
+title: Words to Live By
+description: Reminders on how I want to work with others and share what I know.
 published: 2026-08-01
 translationKey: words-to-live-by
 lang: en
@@ -34,5 +35,4 @@ lang: en
 14. TPF is about “doing things right” internally—making sure the product is feasible and effective given the current technology. PMF is about “doing the right things” for users—ensuring the product solves real problems and is embraced by the market.
 
 15. You can only succeed, if the people around you want to help you succeed. So live in a way, that would make other want to help you.
-
 

@@ -13,21 +13,13 @@ emphasis on typography, whitespace, and long-form reading.
 
 The writing is organized into a few distinct editorial types:
 
-- **Articles** are longer technical essays and personal reflections about AI,
-  engineering, writing, startups, and building. They live in
-  [`src/content/posts/`](src/content/posts/).
-- **Quotes** collect passages from books worth remembering. They live in
-  [`src/content/pages/quotes/`](src/content/pages/quotes/) and are published
-  under `/quotes`.
-- **Lists** track books, project ideas, ambitions, problems worth solving, and
-  words to live by. They live in
-  [`src/content/pages/lists/`](src/content/pages/lists/) and are published under
-  `/lists`.
+- **Essays** are longer technical pieces and personal reflections about AI, engineering, writing, startups, and building. They live in [`src/content/essays/`](src/content/essays/) and are published under `/essays`.
+- **Books** is the [reading list](src/content/pages/books.md). Titles with saved passages link to their [quote pages](src/content/pages/quotes/).
+- **Projects** keeps ideas in two tabs, **To Build** and **To Fix**, with content in [`src/content/pages/projects/`](src/content/pages/projects/).
 - **Notes** are provisional working notes and braindumps. They live in
   [`src/content/notes/`](src/content/notes/). Draft notes are available during
   local development but excluded from production builds.
-- **Pages** contain standalone material such as the About page and the Quotes
-  and Lists indexes. They live in [`src/content/pages/`](src/content/pages/).
+- **Pages** contain standalone material such as About and the Bucket List. They live in [`src/content/pages/`](src/content/pages/).
 
 All dated entries are shown newest first. Draft and future-dated posts are not
 published in production.

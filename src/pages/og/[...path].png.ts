@@ -44,7 +44,7 @@ export const getStaticPaths: GetStaticPaths = async () => {
 
   // ── Fixed routes ────────────────────────────────────────────────────────
   add('home', { eyebrow: siteConfig.tagline ?? siteConfig.title, title: siteConfig.title });
-  add('posts', { eyebrow: siteConfig.title, title: 'Essays' });
+  add('essays', { eyebrow: siteConfig.title, title: 'Essays' });
   add('notes', { eyebrow: siteConfig.title, title: 'Notes' });
   add('browse', { eyebrow: siteConfig.title, title: 'Browse' });
   add('browse/years', { eyebrow: 'Browse', title: 'Years' });
@@ -65,7 +65,7 @@ export const getStaticPaths: GetStaticPaths = async () => {
 
   // ── Posts ───────────────────────────────────────────────────────────────
   for (const post of allPosts) {
-    add(`posts/${getPostSlugPath(post.id, post.filePath)}`, {
+    add(`essays/${getPostSlugPath(post.id, post.filePath)}`, {
       eyebrow: post.data.category ?? 'Essay',
       title:   post.data.title,
     });

@@ -1,7 +1,7 @@
 ---
 title: Danh sách những điều tôi muốn làm trong đời
 lang: vi
-translationKey: lists/bucket-list
+translationKey: bucket-list
 ---
 
 Đây là tập hợp những khát vọng trong đời, vài suy nghĩ bất chợt khi tắm và những điều ngẫu hứng tôi muốn thực hiện trước khi nhắm mắt xuôi tay.
