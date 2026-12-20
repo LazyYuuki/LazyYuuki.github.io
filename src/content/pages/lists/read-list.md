@@ -3,14 +3,9 @@ title: My Read List
 lang: en
 ---
 
-It is just a place where I dump all the books I have read and want to read (non-exhaustive because I probably can't remember everything I have read before making this list either) so I don't I have to remember what the heck I have read.
+This is where I keep track of the books I've read. A few older reads are probably missing.
 
-# Want to read
-
-- [ ] Deep Learning - Ian Goodfellow, Yoshua Bengio, Aaron Courville
-- [ ] Hacking Growth: How Today's Fastest-Growing Companies Drive Breakout Success - Sean Ellis
-- [ ] Traction: How Any Startup Can Achieve Explosive Customer Growth - Gabriel Weinberg, Justin Mares
-- [ ] The Old and New Testaments
+For books I haven't read yet, see my [Want to Read shelf on Goodreads](https://www.goodreads.com/review/list/207356895-huy-bui?shelf=to-read).
 
 # 2026
 
