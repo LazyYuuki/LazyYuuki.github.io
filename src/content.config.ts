@@ -2,7 +2,7 @@ import { defineCollection } from 'astro:content';
 import { z } from "astro/zod";
 import { glob, file } from 'astro/loaders';
 
-export const POSTS_PATH = "src/content/posts/";
+export const ESSAYS_PATH = "src/content/essays/";
 export const PAGES_PATH = "src/content/pages/";
 export const NOTES_PATH = "src/content/notes/";
 
@@ -30,7 +30,7 @@ const pages = defineCollection({
 const metaSchema = z.record(z.string(), z.union([z.string(), z.array(z.string())])).optional();
 
 const posts = defineCollection({
-  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/posts' }),
+  loader: glob({ pattern: '**/*.{md,mdx}', base: `./${ESSAYS_PATH}` }),
   schema: z.object({
     title:       z.string(),
     description: z.string(),

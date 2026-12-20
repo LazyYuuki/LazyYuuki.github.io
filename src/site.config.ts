@@ -11,7 +11,7 @@ export const defaultConfig: UserConfig = {
   },
 
   navigation: [
-    { title: 'Essays',  url: '/posts' },
+    { title: 'Essays',  url: '/essays' },
     { title: 'Notes',   url: '/notes' },
     { title: 'About',   url: '/about' },
   ],

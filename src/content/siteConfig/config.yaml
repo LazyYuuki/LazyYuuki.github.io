@@ -11,12 +11,12 @@
     avatar: /avatar.png
 
   navigation:
-    - title: Articles
-      url: /posts
-    - title: Quotes
-      url: /quotes
-    - title: Lists
-      url: /lists
+    - title: Essays
+      url: /essays
+    - title: Books
+      url: /books
+    - title: Projects
+      url: /projects/to-build
     - title: Notes
       url: /notes
     - title: About

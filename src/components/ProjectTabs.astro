@@ -1,0 +1,30 @@
+---
+import type { ContentLanguage } from "@/utils/content";
+
+type Props = {
+  current: "build" | "fix";
+  lang: ContentLanguage;
+};
+
+const { current, lang } = Astro.props;
+const suffix = lang === "vi" ? "/vi" : "";
+const tabs = [
+  { id: "build", href: `/projects/to-build${suffix}`, label: lang === "vi" ? "Muốn xây dựng" : "To Build" },
+  { id: "fix", href: `/projects/to-fix${suffix}`, label: lang === "vi" ? "Muốn giải quyết" : "To Fix" },
+];
+---
+
+<nav aria-label={lang === "vi" ? "Danh sách dự án" : "Project lists"} class="mt-6 flex flex-wrap gap-x-6 gap-y-2 border-b border-muted-foreground/20 font-mono text-sm">
+  {tabs.map(({ id, href, label }) => (
+    <a
+      href={href}
+      aria-current={id === current ? "page" : undefined}
+      class:list={[
+        "border-b-2 px-1 py-2 hover:text-foreground",
+        id === current ? "border-current text-foreground" : "border-transparent text-muted-foreground",
+      ]}
+    >
+      {label}
+    </a>
+  ))}
+</nav>

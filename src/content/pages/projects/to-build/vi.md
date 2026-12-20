@@ -1,12 +1,12 @@
 ---
-title: Danh sách dự án muốn xây dựng
+title: "Dự án: Muốn xây dựng"
 lang: vi
-translationKey: lists/build-list
+translationKey: projects/to-build
 ---
 
-Đây là nơi tôi trút ra tất cả những "greatest idea ever that may or may not see the light of day that I want to build."
+Những ý tưởng tôi muốn xây dựng, dù có thể không bao giờ thành hiện thực.
 
-# Không giới hạn thời gian
+## Không giới hạn thời gian
 
 1. ~~[ ] Một thư viện Tensor khác~~
 2. ~~[ ] Làm một trình chỉnh sửa ghi chú dưới dạng PWA có thể chạy trên Ipad~~
@@ -20,7 +20,7 @@ translationKey: lists/build-list
 10. [ ] Một ứng dụng tóm tắt và đề xuất podcast phù hợp
 11. [ ] Làm tính năng nhập emoji cho gitui
 
-# 2025
+## 2025
 
 1. [ ] Tự xây dựng một bản triển khai GPT hoàn toàn bằng Zig.
 2. [ ] Làm ứng dụng email của riêng tôi, theo đúng cách tôi muốn sử dụng.

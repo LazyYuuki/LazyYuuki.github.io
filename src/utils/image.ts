@@ -5,8 +5,8 @@
  * folder-based post structure.
  *
  * Reads from:
- *   src/content/posts/{postDir}/gallery/      — dedicated gallery images
- *   src/content/posts/{postDir}/attachments/  — inline and cover images
+ *   src/content/essays/{postDir}/gallery/      — dedicated gallery images
+ *   src/content/essays/{postDir}/attachments/  — inline and cover images
  */
 
 import type { ImageMetadata } from 'astro';
@@ -41,7 +41,7 @@ const allAttachmentImages = import.meta.glob<{ default: ImageMetadata }>(
 
 /**
  * Derive post directory name from entry.filePath
- * e.g. src/content/posts/2026-03-rajgad/index.md → 2026-03-rajgad
+ * e.g. src/content/essays/2026-03-rajgad/index.md → 2026-03-rajgad
  */
 export function extractPostDir(filePath: string): string {
   const parts = filePath.split('/');
@@ -79,13 +79,13 @@ export function shuffleArray<T>(array: T[]): T[] {
  * Resolve a vault-absolute image path to a glob key.
  *
  * Handles:
- *   posts/2011-03-21-bhuleshwar/attachments/image.jpg
- *   → /src/content/posts/2011-03-21-bhuleshwar/attachments/image.jpg
+ *   essays/2011-03-21-bhuleshwar/attachments/image.jpg
+ *   → /src/content/essays/2011-03-21-bhuleshwar/attachments/image.jpg
  */
 function vaultPathToGlobKey(vaultPath: string): string {
   // Already a glob key
   if (vaultPath.startsWith('/src/content/')) return vaultPath;
-  // Vault-absolute: posts/...
+  // Vault-absolute: essays/...
   if (vaultPath.startsWith('travels/')) return `/src/content/${vaultPath}`;
   // Fallback
   return `/src/content/${vaultPath}`;
@@ -165,14 +165,14 @@ export function getCoverImage(
 
 /**
  * Get gallery images for a post, sorted by filename.
- * Reads from src/content/travels/{postDir}/gallery/
+ * Reads from src/content/essays/{postDir}/gallery/
  */
 export function getGalleryImages(filePath: string): GalleryImage[] {
   const postDir = extractPostDir(filePath);
   if (!postDir) return [];
 
   return Object.entries(allGalleryImages)
-    .filter(([path]) => path.includes(`/posts/${postDir}/gallery/`))
+    .filter(([path]) => path.includes(`/essays/${postDir}/gallery/`))
     .sort(([a], [b]) => a.localeCompare(b))
     .map(([path, mod]) => {
       const filename = path.split('/').pop() ?? '';

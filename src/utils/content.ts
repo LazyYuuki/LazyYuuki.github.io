@@ -2,7 +2,7 @@ import { getCollection, type CollectionEntry } from "astro:content";
 import { getAssetPath } from "./url";
 import { slugify } from "./text";
 
-import { POSTS_PATH, PAGES_PATH, NOTES_PATH } from "../content.config";
+import { ESSAYS_PATH, PAGES_PATH, NOTES_PATH } from "../content.config";
 export type Post = CollectionEntry<"posts">;
 export type Page = CollectionEntry<"pages">;
 export type Note = CollectionEntry<"notes">;
@@ -154,10 +154,10 @@ export async function getPrimaryEntries(): Promise<(Post | Note)[]> {
  * Remove hidden folders and normalize directory segments.
  *
  * Example:
- * posts/_2026/Japan Beyond Places.md
+ * essays/_2026/Japan Beyond Places.md
  * -> []
  *
- * posts/travel/Japan/Tokyo.md
+ * essays/travel/Japan/Tokyo.md
  * -> ["travel", "japan"]
  */
 export function getPostPathSegments(
@@ -168,7 +168,7 @@ export function getPostPathSegments(
   }
 
   return filePath
-    .replace(POSTS_PATH, "")
+    .replace(ESSAYS_PATH, "")
     .split("/")
     .filter(Boolean)
     .filter((segment) => !segment.startsWith("_"))
@@ -275,14 +275,14 @@ export function getPageUrl(
  * Full post URL.
  *
  * Example:
- * "/posts/travel/japan/tokyo"
+ * "/essays/travel/japan/tokyo"
  */
 export function getPostUrl(
   id: string,
   filePath?: string
 ): string {
   return getAssetPath(
-    `posts/${getPostSlugPath(id, filePath)}`
+    `essays/${getPostSlugPath(id, filePath)}`
   );
 }
 

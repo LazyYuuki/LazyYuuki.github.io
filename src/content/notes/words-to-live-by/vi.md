@@ -1,5 +1,6 @@
 ---
 title: Những lời để sống theo
+description: Những lời nhắc về cách tôi muốn làm việc với người khác và chia sẻ những gì mình biết.
 published: 2026-08-01
 translationKey: words-to-live-by
 lang: vi
@@ -34,5 +35,4 @@ lang: vi
 14. TPF nói về “doing things right” trong nội bộ—đảm bảo sản phẩm khả thi và hiệu quả với công nghệ hiện tại. PMF nói về “doing the right things” cho người dùng—đảm bảo sản phẩm giải quyết các vấn đề thực tế và được thị trường đón nhận.
 
 15. Bạn chỉ có thể thành công nếu những người xung quanh muốn giúp bạn thành công. Vì vậy, hãy sống theo cách khiến người khác muốn giúp đỡ bạn.
-
 

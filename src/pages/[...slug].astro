@@ -3,6 +3,7 @@ import { render } from "astro:content";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import PageHeader from "@/components/PageHeader.astro";
 import LanguageSwitch from "@/components/LanguageSwitch.astro";
+import ProjectTabs from "@/components/ProjectTabs.astro";
 import { getAllPages, getPageSlugPath, getPageUrl, getTranslationLinks } from "@/utils/content";
 
 export async function getStaticPaths() {
@@ -22,7 +23,11 @@ const { page } = Astro.props;
 const { Content } = await render(page);
 const translations = getTranslationLinks(page, await getAllPages());
 const canonicalHref = getPageUrl(page.id, page.filePath);
-const isAlias = Astro.params.slug !== getPageSlugPath(page.id, page.filePath);
+const slug = getPageSlugPath(page.id, page.filePath);
+const isAlias = Astro.params.slug !== slug;
+const projectTab = page.data.translationKey === "projects/to-build" ? "build"
+  : page.data.translationKey === "projects/to-fix" ? "fix" : undefined;
+const heading = projectTab ? (page.data.lang === "vi" ? "Dự án" : "Projects") : page.data.title;
 ---
 
 <BaseLayout
@@ -33,14 +38,25 @@ const isAlias = Astro.params.slug !== getPageSlugPath(page.id, page.filePath);
   alternates={translations}
 >
   <div class="layout-content">
-    <PageHeader title={page.data.title} />
+    <PageHeader title={heading} />
 
     <LanguageSwitch currentLang={page.data.lang} translations={translations} />
+
+    {projectTab && <ProjectTabs current={projectTab} lang={page.data.lang} />}
+
+    {slug.startsWith("quotes/") && (
+      <p class="mt-4 font-mono text-xs text-muted-foreground">
+        <a href="/books" class="underline underline-offset-4 hover:text-foreground">Back to Books</a>
+      </p>
+    )}
 
     <article
       data-pagefind-body
       data-pagefind-ignore={isAlias ? "all" : undefined}
-      class="markdown-content py-8"
+      class:list={[
+        "markdown-content py-8",
+        slug === "books" && "[&_time]:font-mono [&_time]:text-xs [&_time]:uppercase [&_time]:text-muted-foreground",
+      ]}
     >
       <meta data-pagefind-meta="title[content]" content={page.data.title} />
       <meta data-pagefind-sort="date[content]" content={page.data.updated?.toISOString()} />

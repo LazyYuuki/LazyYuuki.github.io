@@ -1,10 +1,10 @@
 ---
-title: Danh sách vấn đề của tôi
+title: "Dự án: Muốn giải quyết"
 lang: vi
-translationKey: lists/problems-list
+translationKey: projects/to-fix
 ---
 
-Đây chỉ là nơi tôi nói về tất cả những vấn đề trong cuộc sống mà mình bất chợt nghĩ đến.
+Những vấn đề tôi từng gặp và muốn giải quyết.
 
 1. Việc kiểm tra trong ngành sản xuất thực phẩm vẫn do con người thực hiện, rất mệt mỏi và nguy hiểm với một số nguyên liệu như hành tây, v.v. Công việc này cũng rất dễ xảy ra sai sót và tốn nhiều nhân lực.
 2. Không có cách dễ dàng để lấy favicon hoặc logo của một công ty, dự án hay bất cứ thứ gì

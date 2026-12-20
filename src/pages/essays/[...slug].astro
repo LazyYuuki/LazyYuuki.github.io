@@ -37,7 +37,6 @@ const readingTimeLabel = post.data.lang === "vi"
   ? `${readingTime.minutes} phút đọc`
   : readingTime.text;
 
-const postPath = `/posts/${getPostSlugPath(post.id, post.filePath)}`;
 const canonicalHref = getPostUrl(post.id, post.filePath);
 const isAlias = Astro.params.slug !== getPostSlugPath(post.id, post.filePath);
 const schema = {
@@ -49,8 +48,8 @@ const schema = {
   dateModified: (post.data.updated ?? post.data.published).toISOString(),
   author: { "@type": "Person", name: siteConfig.author.name },
   inLanguage: post.data.lang,
-  image: absoluteUrl(getOgImagePath(postPath), Astro.site),
-  url: absoluteUrl(postPath, Astro.site),
+  image: absoluteUrl(getOgImagePath(canonicalHref), Astro.site),
+  url: absoluteUrl(canonicalHref, Astro.site),
 };
 ---
 
@@ -70,7 +69,7 @@ const schema = {
       data-pagefind-ignore={isAlias ? "all" : undefined}
     >
       <a
-        href={getAssetPath("posts")}
+        href={getAssetPath("essays")}
         class="not-prose font-mono text-xs uppercase tracking-wide text-clay hover:underline"
       >
         ← {essaysLabel}

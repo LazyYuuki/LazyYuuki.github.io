@@ -12,6 +12,28 @@ import { resolveVaultImagePaths, imageAttributes, galleryGrouping } from './src/
 export default defineConfig({
   site: 'https://lazyyuuki.github.io',
 
+  redirects: {
+    '/posts': '/essays',
+    '/posts/[...slug]': '/essays/[...slug]',
+    '/quotes': '/books',
+    '/lists/read-list': '/books',
+    '/projects': '/projects/to-build',
+    '/projects/en': '/projects/to-build',
+    '/projects/vi': '/projects/to-build/vi',
+    '/lists': '/projects/to-build',
+    '/lists/en': '/projects/to-build',
+    '/lists/vi': '/projects/to-build/vi',
+    '/lists/build-list': '/projects/to-build',
+    '/lists/build-list/en': '/projects/to-build',
+    '/lists/build-list/vi': '/projects/to-build/vi',
+    '/lists/problems-list': '/projects/to-fix',
+    '/lists/problems-list/en': '/projects/to-fix',
+    '/lists/problems-list/vi': '/projects/to-fix/vi',
+    '/lists/bucket-list': '/bucket-list',
+    '/lists/bucket-list/en': '/bucket-list',
+    '/lists/bucket-list/vi': '/bucket-list/vi',
+  },
+
   vite: {
     plugins: [tailwindcss()],
     build: {
