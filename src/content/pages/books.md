@@ -11,6 +11,7 @@ For books I want to read but haven't gotten to it yet, see my [Want to Read shel
 
 ## 2026
 
+- [x] [The Psychology of Money](/quotes/the-psychology-of-money) — Morgan Housel
 - [x] [How Big Things Get Done](/quotes/how-big-things-get-done) — Bent Flyvbjerg, Dan Gardner · <time datetime="2026-12-13">Dec 13</time>
 - [x] [Utopia for Realists](/quotes/utopia-for-realist) — Rutger Bregman · <time datetime="2026-11-09">Nov 9</time>
 
