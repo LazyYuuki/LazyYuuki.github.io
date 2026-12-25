@@ -1,6 +1,6 @@
 ---
 title: The Psychology of Money
-updated: 2026-12-25T11:24:39+08:00
+updated: 2026-12-25T16:37:48+08:00
 lang: en
 ---
 
@@ -10,11 +10,11 @@ lang: en
 
 > A few years ago, *The New York Times* did a story on the working conditions of Foxconn, the massive Taiwanese electronics manufacturer. The conditions are often atrocious. Readers were rightly upset. But a fascinating response to the story came from the nephew of a Chinese worker, who wrote in the comment section:
 >
-> My aunt worked several years in what Americans call “sweat shops.” It was hard work. Long hours, “small” wage, “poor” working conditions. Do you know what my aunt did before she worked in one of these factories? She was a prostitute.
->
-> The idea of working in a “sweat shop” compared to that old lifestyle is an improvement, in my opinion. I know that my aunt would rather be “exploited” by an evil capitalist boss for a couple of dollars than have her body be exploited by several men for pennies.
->
-> That is why I am upset by many Americans’ thinking. We do not have the same opportunities as the West. Our governmental infrastructure is different. The country is different. Yes, factory is hard labor. Could it be better? Yes, but only when you compare such to American jobs.
+> > My aunt worked several years in what Americans call “sweat shops.” It was hard work. Long hours, “small” wage, “poor” working conditions. Do you know what my aunt did before she worked in one of these factories? She was a prostitute.
+> >
+> > The idea of working in a “sweat shop” compared to that old lifestyle is an improvement, in my opinion. I know that my aunt would rather be “exploited” by an evil capitalist boss for a couple of dollars than have her body be exploited by several men for pennies.
+> >
+> > That is why I am upset by many Americans’ thinking. We do not have the same opportunities as the West. Our governmental infrastructure is different. The country is different. Yes, factory is hard labor. Could it be better? Yes, but only when you compare such to American jobs.
 
 ## 2. Luck & Risk
 
@@ -30,7 +30,7 @@ lang: en
 >
 > Or, just be careful when assuming that 100% of outcomes can be attributed to effort and decisions. After my son was born, I wrote him a letter that said, in part:
 >
-> Some people are born into families that encourage education; others are against it. Some are born into flourishing economies encouraging of entrepreneurship; others are born into war and destitution. I want you to be successful, and I want you to earn it. But realize that not all success is due to hard work, and not all poverty is due to laziness. Keep this in mind when judging people, including yourself.
+> > Some people are born into families that encourage education; others are against it. Some are born into flourishing economies encouraging of entrepreneurship; others are born into war and destitution. I want you to be successful, and I want you to earn it. But realize that not all success is due to hard work, and not all poverty is due to laziness. Keep this in mind when judging people, including yourself.
 >
 > Therefore, focus less on specific individuals and case studies and more on broad patterns.
 >
@@ -116,11 +116,11 @@ lang: en
 
 > In his book *30 Lessons for Living*, gerontologist Karl Pillemer interviewed a thousand elderly Americans looking for the most important lessons they learned from decades of life experience. He wrote:
 >
-> No one—not a single person out of a thousand—said that to be happy you should try to work as hard as you can to make money to buy the things you want.
->
-> No one—not a single person—said it’s important to be at least as wealthy as the people around you, and if you have more than they do it’s real success.
->
-> No one—not a single person—said you should choose your work based on your desired future earning power.
+> > No one—not a single person out of a thousand—said that to be happy you should try to work as hard as you can to make money to buy the things you want.
+> >
+> > No one—not a single person—said it’s important to be at least as wealthy as the people around you, and if you have more than they do it’s real success.
+> >
+> > No one—not a single person—said you should choose your work based on your desired future earning power.
 >
 > What they did value were things like quality friendships, being part of something bigger than themselves, and spending quality, unstructured time with their children. “Your kids don’t want your money (or what your money buys) anywhere near as much as they want you. Specifically, they want you with them,” Pillemer writes.
 
@@ -164,7 +164,7 @@ lang: en
 
 > The End of History Illusion is what psychologists call the tendency for people to be keenly aware of how much they’ve changed in the past, but to underestimate how much their personalities, desires, and goals are likely to change in the future. Harvard psychologist Daniel Gilbert once said:
 >
-> At every stage of our lives we make decisions that will profoundly influence the lives of the people we’re going to become, and then when we become those people, we’re not always thrilled with the decisions we made. So young people pay good money to get tattoos removed that teenagers paid good money to get. Middle-aged people rushed to divorce people who young adults rushed to marry. Older adults work hard to lose what middle-aged adults worked hard to gain. On and on and on.
+> > At every stage of our lives we make decisions that will profoundly influence the lives of the people we’re going to become, and then when we become those people, we’re not always thrilled with the decisions we made. So young people pay good money to get tattoos removed that teenagers paid good money to get. Middle-aged people rushed to divorce people who young adults rushed to marry. Older adults work hard to lose what middle-aged adults worked hard to gain. On and on and on.
 
 ## 15. Nothing’s Free
 
