@@ -82,7 +82,7 @@ export async function getAllPages(): Promise<Page[]> {
     return pagesCache;
   }
 
-  const pages = await getCollection("pages");
+  const pages = await getCollection("pages", ({ data }) => import.meta.env.DEV || !data.draft);
 
   pagesCache = sortPages(pages);
 

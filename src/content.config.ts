@@ -20,6 +20,7 @@ const pages = defineCollection({
     title:          z.string(),
     updated:        z.coerce.date().optional(),
     lang:           z.enum(['en', 'vi']),
+    draft:          z.boolean().default(false),
     translationKey: z.string().min(1).optional(),
   }),
 });
