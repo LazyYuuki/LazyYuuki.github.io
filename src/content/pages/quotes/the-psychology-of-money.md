@@ -135,7 +135,7 @@ lang: en
 
 *Page 89*
 
-> In his book *Lessons for Living*, gerontologist Karl Pillemer interviewed a thousand elderly Americans looking for the most important lessons they learned from decades of life experience. He wrote:
+> In his book *30 Lessons for Living*, gerontologist Karl Pillemer interviewed a thousand elderly Americans looking for the most important lessons they learned from decades of life experience. He wrote:
 >
 > > No one—not a single person out of a thousand—said that to be happy you should try to work as hard as you can to make money to buy the things you want.
 > >
